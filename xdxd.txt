@@ -1,0 +1,24 @@
+1.  Punto más débil de PGP: El eslabón más débil suele ser la gestión de
+    las claves privadas por parte del usuario (protección con
+    contraseñas débiles, pérdida, robo o falta de validación de la
+    autenticidad de claves públicas). Es decir, no el algoritmo, sino el
+    factor humano.
+
+2.  Uso conveniente de cifrado simétrico: Se recomienda cuando todos los
+    participantes pueden compartir de forma segura una misma clave y se
+    requiere velocidad y eficiencia en grandes volúmenes de datos (por
+    ejemplo, cifrado de discos, respaldos locales o comunicaciones en
+    sistemas cerrados).
+
+3.  Ciclo de vida del desarrollo de software seguro (SSDLC):
+
+-   Planificación: identificar requisitos de seguridad desde el inicio.
+-   Análisis: evaluar riesgos, amenazas y definir controles.
+-   Diseño: aplicar principios de seguridad en la arquitectura
+    (minimizar superficie de ataque).
+-   Implementación: codificar siguiendo buenas prácticas seguras.
+-   Pruebas: realizar pruebas de seguridad (penetración, revisión de
+    código, fuzzing).
+-   Despliegue: configurar de forma segura el entorno de producción.
+-   Mantenimiento: monitorear, actualizar parches, gestionar
+    vulnerabilidades nuevas.
